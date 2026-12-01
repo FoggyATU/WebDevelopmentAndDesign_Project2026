@@ -1,10 +1,12 @@
 // load express
 const express = require('express');
+const compression = require('compression');
 // load handlebars
 const exphbs = require('express-handlebars');
 
 // instantiate express
 const app = express();
+app.use(compression())
 
 const PORT = 3000;
 
