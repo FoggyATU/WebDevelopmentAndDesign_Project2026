@@ -2,5 +2,8 @@
   "dependencies": {
     "express": "^5.2.1",
     "express-handlebars": "^9.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
   }
 }

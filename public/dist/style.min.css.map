@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../css/styles.css"],
+  "sourcesContent": ["@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');\r\n\r\nhtml,\r\nbody {\r\n    width: 90%;\r\n    margin: 0 auto;\r\n    padding: 0px;\r\n    font-family: \"Fredoka\", sans-serif;\r\n}\r\n\r\n.active {\r\n    color: white;\r\n    background-color: green;\r\n    padding: 0.5em;\r\n}\r\n\r\nnav ul li a:hover {\r\n    color: white;\r\n    background-color: rgb(100, 0, 27);\r\n}\r\n\r\np {\r\n    color: blue;\r\n}\r\n\r\n.productCard{\r\n    width: 18rem;\r\n    margin: 20px;\r\n}\r\n\r\nfooter{\r\n    text-align: center;\r\n    width: 100%;\r\n}\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"],
+  "mappings": "qFAEA,KACA,KACI,MAAO,IAJX,OAKY,EAAE,KALd,QAMa,EACT,YAAa,OAAS,CAAE,UAC5B,CAEA,CAAC,OACG,MAAO,KACP,iBAAkB,MAZtB,QAaa,IACb,CAEA,IAAI,GAAG,GAAG,CAAC,OACP,MAAO,KACP,iBAAkB,OACtB,CAEA,EACI,MAAO,IACX,CAEA,CAAC,YACG,MAAO,MA1BX,OA2BY,IACZ,CAEA,OACI,WAAY,OACZ,MAAO,IACX",
+  "names": []
+}
