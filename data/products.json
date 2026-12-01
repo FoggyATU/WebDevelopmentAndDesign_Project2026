@@ -1,30 +1,27 @@
 [
   {
     "id": "1",
-    "name": "Morning Blend Coffee",
+    "name": "Wizard Robe",
     "category": "Clothing",
-    "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
+    "description": "deac",
     "price": 12.5,
-    "image": "/images/products/product-1.png",
-    "alt": "Placeholder image for Morning Blend Coffee"
+    "image": "/images/products/product-1.png"
   },
   {
     "id": "2",
     "name": "Cone Hat",
     "category": "Hats",
-    "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
+    "description": "desc",
     "price": 12.5,
-    "image": "/images/products/product-2.png",
-    "alt": "Placeholder image for Morning Blend Coffee"
+    "image": "/images/products/product-2.png"
   },
   {
     "id": "3",
     "name": "Star Wand",
     "category": "Wands",
-    "description": "A star wand, suitable for someone weilding star magic. Maybe a Wizard Fella.",
+    "description": "desc",
     "price": 13.95,
-    "image": "/images/products/product-3.png",
-    "alt": "Image of the Star Wand"
+    "image": "/images/products/product-3.png"
   }
 
 ]

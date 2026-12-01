@@ -1,9 +1,10 @@
 <main>
   <h1>Shop</h1>
 
-  <section class="shopGrid">
+  <div class="container flex-wrap d-flex justify-content-around">
     {{#each products}}
       {{> _productCard}}
+      {{> _productCard}}
     {{/each}}
-  </section>
+  </div>
 </main>

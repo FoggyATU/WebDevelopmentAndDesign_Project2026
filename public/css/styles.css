@@ -1,18 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
 html,
 body {
     width: 90%;
     margin: 0 auto;
     padding: 0px;
-}
-
-nav ul {
-    list-style: none;
-    padding-left: 0;
-}
-
-nav li {
-    display: inline;
-
+    font-family: "Fredoka", sans-serif;
 }
 
 .active {
@@ -30,28 +23,14 @@ p {
     color: blue;
 }
 
-.shopGrid{
-    display: grid;
-}
-
 .productCard{
-    padding: 20px;
-    background-color: rgb(231, 231, 231);
+    width: 18rem;
     margin: 20px;
-    max-width: 300px;
 }
 
-
-@media (min-width:700px) {
-    .shopGrid{
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (min-width:1000px) {
-    .shopGrid{
-        grid-template-columns: repeat(3, 1fr);
-    }
+footer{
+    text-align: center;
+    width: 100%;
 }
 
 
