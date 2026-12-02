@@ -1,16 +1,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
 
+.nav-link{
+    --bs-navbar-active-color: #ffff;
+}
+
 html,
 body {
     width: 90%;
     margin: 0 auto;
     padding: 0px;
     font-family: "Fredoka", sans-serif;
+    background-color: #F7EBEC;
+    color: #390040;
 }
 
 .active {
-    color: white;
-    background-color: rgb(255, 241, 160);
+    background-color: #730071;
     padding: 0.5em;
 }
 
@@ -23,8 +28,7 @@ body {
 }
 
 nav ul li a:hover {
-    color: white;
-    background-color: rgb(255, 190, 160);
+    background-color: #a36fa2;
 }
 
 .productCard{
@@ -34,9 +38,11 @@ nav ul li a:hover {
 
 footer{
     text-align: center;
-    width: 100%;
 }
 
+.bigicon{
+    font-size: 30px;
+}
 
 
 
