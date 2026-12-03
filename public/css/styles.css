@@ -44,6 +44,26 @@ footer{
     font-size: 30px;
 }
 
+.btn-primary{
+    --bs-btn-bg: #730071;
+    --bs-btn-border-color: #a36fa2;
+}
+
+.btn-primary:hover{
+    --bs-btn-hover-bg: #960493;
+    --bs-btn-hover-border-color: #730071;
+}
+
+.btn-primary:active{
+    --bs-btn-active-bg: #6b0469;
+    --bs-btn-active-border-color: #730071;
+}
+
+.nodecor{
+    color: #390040;
+    text-decoration: none;
+}
+
 
 
 

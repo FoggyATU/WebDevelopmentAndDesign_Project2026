@@ -1,8 +1,10 @@
 <article class="productCard card">
-    <img class="card-img-top" src="{{image}}" alt="Image of {{name}}">
-    <div class="card-body">
-        <h5 class="card-title">{{name}}</h5>
-        <p class="card-text">Price: {{euro price}}</p>
-        <button type="button" data-add-to-cart="{{id}}" class="btn btn-primary" style="width: 100%;">Add to cart</button>
-    </div>
+    <a href="/product/{{id}}" class="nodecor">
+        <img class="card-img-top" src="{{image}}" alt="Image of {{name}}">
+        <div class="card-body">
+            <h5 class="card-title">{{name}}</h5>
+            <p class="card-text">Price: {{euro price}}</p>
+            <button type="button" data-add-to-cart="{{id}}" class="btn btn-primary w-100">Add to cart</button>
+        </div>
+    </a>
 </article>
