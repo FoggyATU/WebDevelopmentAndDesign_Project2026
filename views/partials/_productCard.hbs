@@ -1,10 +1,14 @@
 <article class="productCard card">
-    <a class="nodecor" href="/product/{{id}}">
+    <a href="/product/{{id}}">
         <img class="card-img-top" src="{{image}}" alt="Image of {{name}}">
     </a>
-    <div class="card-body">
-        <h5 class="card-title">{{name}}</h5>
-        <p class="card-text">Price: {{euro price}}</p>
-        <button type="button" data-add-to-cart="{{id}}" class="btn btn-primary w-100">Add to cart</button>
+    <div class="card-body container row">
+        <div class="col">
+            <h5 class="card-title">{{name}}</h5>
+            <p class="card-text">Price: {{euro price}}</p>
+        </div>
+        <div class="col col-3">
+            <button type="button" data-add-to-cart="{{id}}" class="btn btn-primary"><i class="bi bi-bag-plus-fill bigicon"></i></button>
+        </div>
     </div>
 </article>
