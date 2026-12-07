@@ -31,6 +31,7 @@ app.engine(
 // load the product catalogue from a JSON file
 // each product has: id, name, description, price, image, alt
 const products = require('./data/products.json');
+const newArrivals = require('./data/products.json').slice(0,3);
 // set the view engine to handlesbards
 app.set('view engine', 'hbs');
 // where to find all of the view
@@ -49,7 +50,7 @@ app.get('/', (req, res) => {
   // set specifics for <head>
   head={title: "Home"}
   // pass object to to render in "index"
-  res.render('index', {state, head});
+  res.render('index', {state, head, newArrivals});
   // send this to terminal where node app is running
   console.log('home')
 

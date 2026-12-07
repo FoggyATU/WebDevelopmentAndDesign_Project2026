@@ -1,4 +1,17 @@
 <main>
-    <h1>~Home~</h1>
-    <p>Welcome to the home page of our application!</p>
+    <section class="text-center">
+        <h1>Welcome to the Wizard Store!</h1>
+        <p>Hello</p>
+    </section>
+
+    <h3>New Arrivals!</h3>
+    <div class="container flex-wrap d-flex justify-content-around">
+        {{#each newArrivals}}
+            {{> _productCard}}
+        {{/each}}
+    </div>
+
+    <div class="row justify-content-center mt-5 mb-5">
+        <button type="button" class="btn btn-primary w-2">View all items!</button>
+    </div>
 </main>
