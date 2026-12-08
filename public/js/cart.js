@@ -26,7 +26,7 @@ function cartItemHTML(product, qty) {
       <input type="number" id="qty-${product.id}" min="1" max="99"
              value="${qty}" data-qty="${product.id}">
       <p class="line-total">${euro(product.price * qty)}</p>
-      <button type="button" data-remove="${product.id}">
+      <button type="button" class="btn btn-primary" data-remove="${product.id}">
         Remove <span class="visually-hidden">${product.name}</span>
       </button>
     </li>`;

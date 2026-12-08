@@ -10,13 +10,12 @@
                     <li class="nav-item"><a class='{{#if state.home}}active{{/if}} nav-link' href='/'>Home</a></li>
                     <li class="nav-item"><a class='{{#if state.shop}}active{{/if}} nav-link' href='/shop'>Shop</a></li>
                     <li class="nav-item"><a class='{{#if state.contact}}active{{/if}} nav-link' href='/contact'>Contact</a></li>
-                    <li class="nav-item"><a class='{{#if state.cart}}active{{/if}} nav-link' href='/cart'>Cart (<span data-cart-count>0</span>)</a></li>
                </ul>
           </div>
 
           <ul class="navbar-nav">
                <li class="nav-item"><a href="#" class="nav-link"><i class="bi bi-person-fill bigicon"></i></a></li>
-               <li class="nav-item"><a href="#" class="nav-link"><i class="bi bi-bag-fill bigicon"></i></a></li>
+               <li class="nav-item"><a class='{{#if state.cart}}active{{/if}} nav-link' href='/cart'><i class="bi bi-bag-fill bigicon"></i><span class="cart-count text-center" data-cart-count>0</span></a></li>
           </ul>
      </div>
 </nav>

@@ -1,7 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
 
-.nav-link{
-    --bs-navbar-active-color: #ffff;
+:root{
+    --background-color: #F7EBEC;
+    --active-color: #730071;
+    --text-color: #390040;
 }
 
 html,
@@ -10,25 +12,28 @@ body {
     margin: 0 auto;
     padding: 0px;
     font-family: "Fredoka", sans-serif;
-    background-color: #F7EBEC;
-    color: #390040;
+    background-color: var(--background-color);
+    color: var(--text-color);
 }
 
 .active {
-    background-color: #730071;
+    background-color: var(--active-color);
     padding: 0.5em;
 }
 
-.active::before{
-    content: "★ ";
+.cart-count{
+    position: absolute;
+    color: var(--background-color);
+    transform: translate(-30px,13px);
+    width: 30px;
 }
 
-.active::after{
-    content: " ★";
+.active .cart-count{
+    color: var(--active-color);
 }
 
-nav ul li a:hover {
-    background-color: #a36fa2;
+.cart-list{
+    list-style: none;
 }
 
 .productCard{
@@ -36,27 +41,39 @@ nav ul li a:hover {
     margin: 20px;
 }
 
-footer{
-    text-align: center;
-}
-
 .bigicon{
     font-size: 30px;
 }
 
+
+/* Nav */
+
+.nav-link{
+    --bs-navbar-active-color: white;
+}
+
+nav ul li a:hover {
+    background-color: color-mix(in srgb,var(--active-color), white 50%);
+}
+
+.navbar-toggler{
+    border: none;
+}
+
+
+/* Buttons */
+
 .btn-primary{
-    --bs-btn-bg: #730071;
-    --bs-btn-border-color: #a36fa2;
+    --bs-btn-bg: var(--active-color);
+    border: none;
 }
 
 .btn-primary:hover{
-    --bs-btn-hover-bg: #960493;
-    --bs-btn-hover-border-color: #730071;
+    --bs-btn-hover-bg: color-mix(in srgb,var(--active-color), pink 20%)
 }
 
 .btn-primary:active{
-    --bs-btn-active-bg: #6b0469;
-    --bs-btn-active-border-color: #730071;
+    --bs-btn-active-bg: color-mix(in srgb,var(--active-color), black 20%)
 }
 
 
