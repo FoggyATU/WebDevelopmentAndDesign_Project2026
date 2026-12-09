@@ -124,6 +124,12 @@ app.get('/register', (req, res) => {
   res.render('register', { state, head });
 });
 
+app.get('/about', (req, res) => {
+  const state = { about: true };
+  const head = { title: 'About' };
+  res.render('about', { state, head });
+});
+
 
 
 // sends the product list as JSON so cart.js can look up
