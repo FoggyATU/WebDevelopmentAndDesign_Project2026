@@ -18,7 +18,6 @@ body {
 
 .active {
     background-color: var(--active-color);
-    padding: 0.5em;
 }
 
 .cart-count{
@@ -45,6 +44,10 @@ body {
     font-size: 30px;
 }
 
+.smallForm{
+    width: 70em;
+}
+
 
 /* Nav */
 
@@ -53,6 +56,15 @@ body {
 }
 
 nav ul li a:hover {
+    background-color: color-mix(in srgb,var(--active-color), white 50%);
+}
+
+.navbar-nav .nav-link.show {
+    background-color: color-mix(in srgb,var(--active-color), white 50%);
+    color: initial;
+}
+
+nav ul li a:active {
     background-color: color-mix(in srgb,var(--active-color), white 50%);
 }
 
@@ -75,7 +87,6 @@ nav ul li a:hover {
 .btn-primary:active{
     --bs-btn-active-bg: color-mix(in srgb,var(--active-color), black 20%)
 }
-
 
 
 

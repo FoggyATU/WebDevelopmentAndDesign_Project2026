@@ -65,13 +65,19 @@ app.get('/contact', (req, res) => {
   });
 
 
-// shop route - lists every product
-app.get('/shop', (req, res) => {
+// shop route - lists products
+// optional category parameter which is used to filter products
+app.get('/shop/{:category}', (req, res) => {
   const state = { shop: true };
   const head = { title: 'Shop' };
-  // pass the whole products array to the "shop" view
+  const category = req.params.category || ''
+  let filteredProducts = products;
+  if (category != ''){
+    filteredProducts = products.filter(function(product){return product.category.toLowerCase() == category.toLowerCase()})
+  }
+  // pass the filtered products array to the "shop" view
   // the view loops over it with {{#each products}}
-  res.render('shop', { state, head, products });
+  res.render('shop', { state, head, filteredProducts, category});
 });
 
 // product detail route - :id is a route parameter
@@ -105,6 +111,19 @@ app.get('/checkout', (req, res) => {
   const head = { title: 'Checkout' };
   res.render('checkout', { state, head });
 });
+
+app.get('/login', (req, res) => {
+  const state = { account: true };
+  const head = { title: 'Login' };
+  res.render('login', { state, head });
+});
+
+app.get('/register', (req, res) => {
+  const state = { account: true };
+  const head = { title: 'Register' };
+  res.render('register', { state, head });
+});
+
 
 
 // sends the product list as JSON so cart.js can look up

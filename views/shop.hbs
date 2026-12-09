@@ -1,10 +1,10 @@
 <main>
   <h1><span aria-hidden="true">~</span>Shop<span aria-hidden="true">~</span></h1>
-  <h4>{{products.length}} items</h4>
+  <h2>{{category}}<span aria-hidden="true"></h2>
+  <h4>{{filteredProducts.length}} items</h4>
 
   <div class="container flex-wrap d-flex justify-content-around">
-    {{#each products}}
-      {{> _productCard}}
+    {{#each filteredProducts}}
       {{> _productCard}}
     {{/each}}
   </div>
