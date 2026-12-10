@@ -46,7 +46,7 @@ body {
 
 .required{
     color: red;
-    font-weight: 500;
+    font-weight: 600;
 }
 
 
@@ -56,16 +56,16 @@ body {
     --bs-navbar-active-color: white;
 }
 
-nav ul li a:hover {
+.nav-link:hover {
     background-color: color-mix(in srgb,var(--active-color), white 50%);
 }
 
-.navbar-nav .nav-link.show {
+.nav-link.show {
     background-color: color-mix(in srgb,var(--active-color), white 50%);
     color: initial;
 }
 
-nav ul li a:active {
+.nav-link:active {
     background-color: color-mix(in srgb,var(--active-color), white 50%);
 }
 
