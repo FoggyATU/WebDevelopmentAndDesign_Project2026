@@ -14,10 +14,10 @@ const CART_KEY = 'cart';
 // ---------- HTML templates: change these to restyle the cart page ----------
 
 // HTML for one row in the cart. "product" comes from products.json.
-function cartItemHTML(product, qty) {
-
+function cartItemHTML(product, qty,simple=false) {
+  if (simple == false){
     return `
-    <article class="row mb-5">
+      <article class="row mb-5">
         <div class="col col-md-2">
             <a href="/product/${product.id}">
                 <img class="w-100" 
@@ -41,16 +41,34 @@ function cartItemHTML(product, qty) {
         </div>
     </article>
     `;
+  }else{
+       return `
+        <div style="line-height: 0.3;" class="mb-5">
+                <h5>${product.name}</h5>
+                <p>Price for each: ${euro(product.price)}</p>
+                <p>Quantity: ${qty}</p>
+                <p>Price: ${euro(product.price * qty)}</p>
+        </div>
+    `;
+  }
     
 }
 
 // HTML for the total at the bottom of the cart
-function cartSummaryHTML(total) {
-  return `
-    <div class="cart-summary">
-      <p>Total: <strong>${euro(total)}</strong></p>
-      <a href="/checkout"><button class="btn btn-primary btn-lg">Go to checkout!</button></a>
-    </div>`;
+function cartSummaryHTML(total,checkout=false) {
+
+  if( checkout == false){
+      return `
+        <div class="cart-summary">
+          <p>Total: <strong>${euro(total)}</strong></p>
+          <a href="/checkout"><button class="btn btn-primary btn-lg">Go to checkout!</button></a>
+        </div>`;
+  }else{
+      return `
+        <div class="cart-summary">
+          <p>Total: <strong>${euro(total)}</strong></p>
+        </div>`;
+  }
 }
 
 // HTML shown when the cart has nothing in it
@@ -155,6 +173,31 @@ async function renderCart() {
   container.innerHTML = `<ul class="cart-list">${rows}</ul>` + cartSummaryHTML(total);
 }
 
+async function renderCheckoutCart(){
+  const container = document.getElementById('cart-checkout-items');
+  const cart = getCart();
+
+  if (cart.length === 0) {
+    container.innerHTML = emptyCartHTML();
+    return;
+  }
+
+  const response = await fetch('/api/products');
+  const products = await response.json();
+
+  let rows = '';
+  let total = 0;
+  cart.forEach((item) => {
+    const product = products.find((p) => p.id === item.id);
+    if (product) {
+      rows += cartItemHTML(product, item.qty,true);
+      total += product.price * item.qty;
+    }
+  });
+
+  container.innerHTML = `${rows}` + cartSummaryHTML(total,true);
+}
+
 // ---------- listening for clicks and changes ----------
 
 // one click listener for the whole page. It checks what was clicked.
@@ -203,4 +246,7 @@ document.addEventListener('change', async (event) => {
 updateCartCount();
 if (document.getElementById('cart-items')) {
   renderCart();
+}
+if (document.getElementById('cart-checkout-items')){
+  renderCheckoutCart();
 }
