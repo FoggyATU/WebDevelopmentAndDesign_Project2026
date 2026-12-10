@@ -10,12 +10,12 @@
 // below, or just style the class names they use in your CSS.
 
 const CART_KEY = 'cart';
-const Handlebars = require("handlebars");
 
 // ---------- HTML templates: change these to restyle the cart page ----------
 
 // HTML for one row in the cart. "product" comes from products.json.
 function cartItemHTML(product, qty) {
+  /*
   return `
     <li class="cart-item">
       <img src="${product.image}" alt="" width="80" height="80">
@@ -31,6 +31,36 @@ function cartItemHTML(product, qty) {
         Remove <span class="visually-hidden">${product.name}</span>
       </button>
     </li>`;
+    */
+    
+
+    
+    return `
+    <article class="row mb-5">
+        <div class="col col-md-2">
+            <a href="/product/${product.id}">
+                <img class="w-100" 
+                src="${product.image}" 
+                alt="Image of ${product.name}" 
+                srcset="${product.srcset}" 
+                sizes="(min-width: 960px) 540px, 70vw"
+                ></a>
+        </div>
+
+        <div class="col">
+                <h5>${product.name}</h5>
+                <p>Price for each: ${euro(product.price)}</p>
+                <label for="qty-${product.id}">Quantity</label>
+                <input type="number" id="qty-${product.id}" min="1" max="99" value="${qty}" data-qty="${product.id}">
+                <p><b>Total price: ${euro(product.price * qty)}</b></p>
+        </div>
+
+        <div class="col-2 d-flex align-items-center">
+            <button class="btn btn-primary" data-remove="${product.id}"><i class="bi bi-trash3-fill bigicon"></i></button>
+        </div>
+    </article>
+    `;
+    
 }
 
 // HTML for the total at the bottom of the cart
@@ -44,7 +74,7 @@ function cartSummaryHTML(total) {
 
 // HTML shown when the cart has nothing in it
 function emptyCartHTML() {
-  return `<p>Your cart is empty. <a href="/shop">Visit the shop</a></p>`;
+  return `<p>Your cart is empty. <a href="/shop/">Visit the shop</a></p>`;
 }
 
 // ---------- reading and saving the cart ----------

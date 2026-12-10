@@ -44,8 +44,9 @@ body {
     font-size: 30px;
 }
 
-.smallForm{
-    width: 70em;
+.required{
+    color: red;
+    font-weight: 500;
 }
 
 
