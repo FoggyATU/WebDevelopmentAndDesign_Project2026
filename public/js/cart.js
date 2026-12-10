@@ -37,7 +37,7 @@ function cartSummaryHTML(total) {
   return `
     <div class="cart-summary">
       <p>Total: <strong>${euro(total)}</strong></p>
-      <a href="/checkout" class="checkout-link">Go to checkout</a>
+      <a href="/checkout"><button class="btn btn-primary btn-lg">Go to checkout!</button></a>
     </div>`;
 }
 

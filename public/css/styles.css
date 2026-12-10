@@ -33,7 +33,7 @@ body {
 
 .cart-list{
     list-style: none;
-}
+}   
 
 .productCard{
     width: 18rem;
@@ -70,6 +70,18 @@ nav ul li a:active {
 
 .navbar-toggler{
     border: none;
+}
+
+.dropdown-menu{
+    --bs-border-radius: 0;
+}
+
+.dropdown-item:hover{
+    --bs-dropdown-link-hover-bg: color-mix(in srgb,var(--active-color), white 50%);
+}
+
+.dropdown-item:active{
+    --bs-dropdown-link-active-bg: var(--active-color);
 }
 
 

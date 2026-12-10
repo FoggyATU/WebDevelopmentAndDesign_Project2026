@@ -1,6 +1,11 @@
 <article class="productCard card">
     <a href="/product/{{id}}">
-        <img class="card-img-top" src="{{image}}" alt="Image of {{name}}">
+        <img class="card-img-top" 
+        src="{{image}}" 
+        alt="Image of {{name}}" 
+        srcset="{{srcset}}" 
+        sizes="(min-width: 960px) 540px, 70vw"
+        >
     </a>
     <div class="card-body container row">
         <div class="col">
