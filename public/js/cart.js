@@ -10,6 +10,7 @@
 // below, or just style the class names they use in your CSS.
 
 const CART_KEY = 'cart';
+const Handlebars = require("handlebars");
 
 // ---------- HTML templates: change these to restyle the cart page ----------
 

@@ -1,5 +1,12 @@
 <main>
   <h1><span aria-hidden="true">~</span>Your cart<span aria-hidden="true">~</span></h1>
+    
+    <div class="container">
+      {{#each products}}
+        {{> _productInCart}}
+      {{/each}}
+    </div>
+
   <div id="cart-items"></div>
 </main>
 

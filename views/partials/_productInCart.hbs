@@ -1,0 +1,23 @@
+<article class="row mb-5">
+    <div class="col col-md-2">
+        <a href="/product/{{id}}">
+            <img class="w-100" 
+            src="{{image}}" 
+            alt="Image of {{name}}" 
+            srcset="{{srcset}}" 
+            sizes="(min-width: 960px) 540px, 70vw"
+            ></a>
+    </div>
+
+    <div class="col">
+            <h5>{{name}}</h5>
+            <p>Price for each: {{euro price}}</p>
+            <label for="qtt">Quantity</label>
+            <input type="number" min="1" max="99" value="0" id="qtt">
+            <p><b>Total price: {{euro 30}}</b></p>
+    </div>
+
+    <div class="col-2 d-flex align-items-center">
+        <button class="btn btn-primary"><i class="bi bi-trash3-fill bigicon"></i></button>
+    </div>
+</article>
