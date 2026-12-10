@@ -130,13 +130,6 @@ app.get('/about', (req, res) => {
   res.render('about', { state, head });
 });
 
-app.get('/checkout', (req, res) => {
-  const state = { checkout: true };
-  const head = { title: 'Checkout' };
-  res.render('about', { state, head });
-});
-
-
 
 // sends the product list as JSON so cart.js can look up
 // names, prices and images for the ids stored in the cart

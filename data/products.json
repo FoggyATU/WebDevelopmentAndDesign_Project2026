@@ -43,6 +43,15 @@
     "price": 9.99,
     "image": "/images/products/Hat1000.webp",
     "srcset":"/images/products/Hat300.webp 300w, /images/products/Hat500.webp 500w, /images/products/Hat1000.webp 1000w"
+  },
+  {
+    "id": "6",
+    "name": "On the the art of Star Magic",
+    "category": "Books",
+    "description": "A book all about the art of Star Magic. Written by W. Sidus. 230 pages.",
+    "price": 24.90,
+    "image": "/images/products/SidusBook1000.webp",
+    "srcset":"/images/products/SidusBook300.webp 300w, /images/products/SidusBook500.webp 500w, /images/products/SidusBook1000.webp 1000w"
   }
 
 ]

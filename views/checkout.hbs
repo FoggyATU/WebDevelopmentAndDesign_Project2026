@@ -1,0 +1,65 @@
+<main>
+    <h1 class="mb-5"><span aria-hidden="true">~</span>Checkout<span aria-hidden="true">~</span></h1>
+    
+    <form class="container w-75">
+        <h4 class="mb-3">Billing Address</h4>
+        <div class="row mt-3 mb-3">
+            <div class="form-group col">
+                <label for="firstName">First Name <span aria-hidden="true" class="required">*</span></label>
+                <input required type="text" class="form-control" id="firstName" placeholder="John" maxlength="30">
+            </div>
+            <div class="form-group col">
+                <label for="lastName">Last Name <span aria-hidden="true" class="required">*</span></label>
+                <input required type="text" class="form-control" id="lastName" placeholder="Doe" maxlength="30">
+            </div>
+        </div>
+
+        <div class="form-group mb-3">
+            <label for="emailInput">Email <span aria-hidden="true" class="required">*</span></label>
+            <input required type="email" class="form-control" id="emailInput" name="email" placeholder="myemail@email.com">
+        </div>
+
+        <h4 class="mt-5 mb-3">Payement Details</h4>
+
+        <div class="form-group mb-3">
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="paymentMethod" id="creditCardRadio" required checked>
+                <label class="form-check-label" for="creditCardRadio">
+                    Credit Card
+                </label>
+            </div>
+
+            <div class="form-check">
+                
+                <input class="form-check-input" type="radio" name="paymentMethod" id="debitCardRadio" required>
+                <label class="form-check-label" for="debitCardRadio">
+                    Debit Card
+                </label>
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <div class="form-group col">
+                <label for="cardName">Name On Card<span aria-hidden="true" class="required">*</span></label>
+                <input required type="text" class="form-control" id="cardName" name="cardName" placeholder="John Doe" maxlength="30">
+            </div>
+            <div class="form-group col">
+                <label for="cardNumber">Card Number <span aria-hidden="true" class="required">*</span></label>
+                <input required type="text" class="form-control" id="cardNumber" name="cardNumber" placeholder="1111 1111 1111 1111" maxlength="16">
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <div class="form-group col-sm-3">
+                <label for="cardExpiry">Card Expiry<span aria-hidden="true" class="required">*</span></label>
+                <input required type="month" class="form-control" id="cardExpiry" name="cardExpiry">
+            </div>
+            <div class="form-group col-sm-3">
+                <label for="cardCVV">Card CVV<span aria-hidden="true" class="required">*</span></label>
+                <input required type="password" class="form-control" id="cardCVV" name="cardCVV" maxlength="3">
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg w-100">Pay Now</button>
+    </form>
+</main>

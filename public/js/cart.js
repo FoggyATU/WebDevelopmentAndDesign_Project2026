@@ -15,26 +15,7 @@ const CART_KEY = 'cart';
 
 // HTML for one row in the cart. "product" comes from products.json.
 function cartItemHTML(product, qty) {
-  /*
-  return `
-    <li class="cart-item">
-      <img src="${product.image}" alt="" width="80" height="80">
-      <div class="cart-item-details">
-        <a href="/product/${product.id}">${product.name}</a>
-        <p class="price">${euro(product.price)} each</p>
-      </div>
-      <label for="qty-${product.id}">Quantity</label>
-      <input type="number" id="qty-${product.id}" min="1" max="99"
-             value="${qty}" data-qty="${product.id}">
-      <p class="line-total">${euro(product.price * qty)}</p>
-      <button type="button" class="btn btn-primary" data-remove="${product.id}">
-        Remove <span class="visually-hidden">${product.name}</span>
-      </button>
-    </li>`;
-    */
-    
 
-    
     return `
     <article class="row mb-5">
         <div class="col col-md-2">

@@ -1,14 +1,13 @@
-<!--
 <nav class="navbar navbar-expand-lg">
      <div class="container-fluid">
+          <a class="navbar-brand" href="/"><span aria-hidden="true">★</span> Wizard Store <span aria-hidden="true">★</span></a>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
                aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
                <span class="navbar-toggler-icon"></span>
           </button>
 
           <div class="collapse navbar-collapse" id="navbarText">
-               <div class="navbar-nav">
-                    <a class='{{#if state.home}}active{{/if}} nav-link' href='/'>Home</a>
+               <div class="navbar-nav w-100">
                     <li class="nav-item dropdown">
                          <a class='{{#if state.shop}}active{{/if}} nav-link dropdown-toggle' href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Products</a> 
                          <ul class="dropdown-menu">
@@ -19,45 +18,18 @@
                               
                          </ul>
                     </li>
-                    <a class='{{#if state.contact}}active{{/if}} nav-link' href='/contact'>Contact</a>
                     <a class='{{#if state.about}}active{{/if}} nav-link' href='/about'>About</a>
+                    <a class='{{#if state.contact}}active{{/if}} nav-link' href='/contact'>Contact</a>
                </div>
-          </div>
+               <div class="navbar-nav">
+                    <!--These are shown on large screens-->
+                    <a class='{{#if state.account}}active{{/if}} nav-link d-none d-lg-block' href="/register"><i class="bi bi-person-fill bigicon"></i></a>
+                    <a class='{{#if state.cart}}active{{/if}} nav-link d-none d-lg-block' href='/cart'><i class="bi bi-bag-fill bigicon"></i><span class="cart-count text-center" data-cart-count>0</span></a>
 
-          <div class="navbar-nav">
-               <a class='{{#if state.account}}active{{/if}} nav-link' href="/register"><i class="bi bi-person-fill bigicon"></i></a>
-               <a class='{{#if state.cart}}active{{/if}} nav-link' href='/cart'><i class="bi bi-bag-fill bigicon"></i><span class="cart-count text-center" data-cart-count>0</span></a>
-          </div>
-     </div>
-</nav>
--->
-
-<nav class="navbar navbar-expand-lg">
-     <div class="container-fluid row">
-          <div class="navbar-nav col-sm-2">
-               <a class='{{#if state.home}}active{{/if}} nav-link' href='/'>Home</a>
-               <li class="nav-item dropdown">
-                    <a class='{{#if state.shop}}active{{/if}} nav-link dropdown-toggle' href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Products</a> 
-                    <ul class="dropdown-menu">
-                         <li><a class="dropdown-item" href="/shop/">Shop All</a></li>
-                         <li><a class="dropdown-item" href="/shop/Accessories">Accessories</a></li>
-                         <li><a class="dropdown-item" href="/shop/Books">Books</a></li>
-                         <li><a class="dropdown-item" href="/shop/Tools">Tools</a></li>
-                              
-                    </ul>
-               </li>
-               <a class='{{#if state.contact}}active{{/if}} nav-link' href='/contact'>Contact</a>
-               <a class='{{#if state.about}}active{{/if}} nav-link' href='/about'>About</a>
-          </div>
-          
-          <div class="navbar-nav col">
-               <p class="navbar-brand">Hello</p>
-          </div>
-
-          <div class="navbar-nav col-1">
-                <p class="navbar-brand">Hello</p>
-               <a class='{{#if state.account}}active{{/if}} nav-link' href="/register"><i class="bi bi-person-fill bigicon"></i></a>
-               <a class='{{#if state.cart}}active{{/if}} nav-link' href='/cart'><i class="bi bi-bag-fill bigicon"></i><span class="cart-count text-center" data-cart-count>0</span></a>
+                    <!--These are shown on smaller screens-->
+                    <a class='{{#if state.account}}active{{/if}} nav-link d-block d-lg-none' href="/register">Account</a>
+                    <a class='{{#if state.cart}}active{{/if}} nav-link d-block d-lg-none' href='/cart'>Cart (<span data-cart-count>0</span>)</a>
+               </div>
           </div>
      </div>
 </nav>
