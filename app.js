@@ -54,8 +54,9 @@ app.get('/', (req, res) => {
   // set active for navigation
   state={home:true}
   // set specifics for <head>
-  head={title: "Home"}
+  head={title: "Home", description: "Home page for the Wizard Store website!"}
   // pass object to to render in "index"
+
   res.render('index', {state, head, newArrivals});
   // send this to terminal where node app is running
   console.log('home')
@@ -65,7 +66,7 @@ app.get('/', (req, res) => {
 // contact route
 app.get('/contact', (req, res) => {
     state={contact : true}
-    head={title:"Contact"}
+    head={title:"Contact", description: "Use this form to file any feedback or questions directly to us!"}
     res.render('contact', { state, head});
     console.log('contact')
   });
@@ -75,7 +76,7 @@ app.get('/contact', (req, res) => {
 // optional category parameter which is used to filter products
 app.get('/shop/{:category}', (req, res) => {
   const state = { shop: true };
-  const head = { title: 'Shop' };
+  const head = { title: 'Shop', description: "Explore the products of the Wizard Store!"};
   const category = req.params.category || ''
   let filteredProducts = products;
   if (category != ''){
@@ -99,7 +100,7 @@ app.get('/product/:id', (req, res) => {
   }
 
   const state = {}
-  const head = { title: product.name };
+  const head = { title: product.name, description: "Explore the page for "+product.name+". "+product.description};
   res.render('product', { state, head, product });
 });
 
@@ -107,32 +108,32 @@ app.get('/product/:id', (req, res) => {
 // public/js/cart.js fills it in from localStorage in the browser
 app.get('/cart', (req, res) => {
   const state = { cart: true };
-  const head = { title: 'Your cart' };
+  const head = { title: 'Your cart', description: "Review your cart and checkout!"};
   res.render('cart', { state, head});
 });
 
 // checkout route - a starting point for your checkout form
 app.get('/checkout', (req, res) => {
   const state = { cart: true };
-  const head = { title: 'Checkout' };
+  const head = { title: 'Checkout', description: "Fill your details and checkout!"};
   res.render('checkout', { state, head });
 });
 
 app.get('/login', (req, res) => {
   const state = { account: true };
-  const head = { title: 'Login' };
+  const head = { title: 'Login', description: "Login into your existing account!"};
   res.render('login', { state, head });
 });
 
 app.get('/register', (req, res) => {
   const state = { account: true };
-  const head = { title: 'Register' };
+  const head = { title: 'Register', description: "Register for an account to make checkout faster!"};
   res.render('register', { state, head });
 });
 
 app.get('/about', (req, res) => {
   const state = { about: true };
-  const head = { title: 'About' };
+  const head = { title: 'About', description: "Read about the history of our website!"};
   res.render('about', { state, head });
 });
 
