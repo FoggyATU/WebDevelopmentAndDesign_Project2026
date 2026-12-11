@@ -3,10 +3,16 @@ const express = require('express');
 // load handlebars
 const exphbs = require('express-handlebars');
 
+//load Gzip compression
+const compression = require('compression')
+
 // instantiate express
 const app = express();
 
 const PORT = 3000;
+
+//setup compression
+app.use(compression());
 
 // configure express to use handlebars as templating engine
 app.engine(
