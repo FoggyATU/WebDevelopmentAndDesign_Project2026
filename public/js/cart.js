@@ -22,7 +22,7 @@ function cartItemHTML(product, qty,simple=false) {
             <a href="/product/${product.id}">
                 <img class="w-100" 
                 src="${product.image}" 
-                alt="Image of ${product.name}" 
+                alt="Product image of ${product.name}" 
                 srcset="${product.srcset}" 
                 sizes="(min-width: 960px) 540px, 70vw"
                 ></a>
@@ -37,7 +37,7 @@ function cartItemHTML(product, qty,simple=false) {
         </div>
 
         <div class="col-2 d-flex align-items-center">
-            <button class="btn btn-primary" data-remove="${product.id}"><i class="bi bi-trash3-fill bigicon"></i></button>
+            <button class="btn btn-primary" data-remove="${product.id}" aria-label="Remove ${product.name} from cart"><i class="bi bi-trash3-fill bigicon"></i></button>
         </div>
     </article>
     `;

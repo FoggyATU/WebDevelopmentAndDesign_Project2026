@@ -45,7 +45,7 @@ body {
 }
 
 .required{
-    color: red;
+    color: rgb(150, 1, 1);
     font-weight: 600;
 }
 

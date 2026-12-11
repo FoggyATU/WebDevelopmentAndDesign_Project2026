@@ -23,12 +23,12 @@
                </div>
                <div class="navbar-nav">
                     <!--These are shown on large screens-->
-                    <a class='{{#if state.account}}active{{/if}} nav-link d-none d-lg-block' href="/register"><i class="bi bi-person-fill bigicon"></i></a>
-                    <a class='{{#if state.cart}}active{{/if}} nav-link d-none d-lg-block' href='/cart'><i class="bi bi-bag-fill bigicon"></i><span class="cart-count text-center" data-cart-count>0</span></a>
+                    <a class='{{#if state.account}}active{{/if}} nav-link d-none d-lg-block' href="/register" aria-label="Register Button"><i class="bi bi-person-fill bigicon"></i></a>
+                    <a class='{{#if state.cart}}active{{/if}} nav-link d-none d-lg-block' href='/cart' aria-label="Cart Button"><i class="bi bi-bag-fill bigicon"></i><span class="cart-count text-center" data-cart-count>0</span></a>
 
                     <!--These are shown on smaller screens-->
-                    <a class='{{#if state.account}}active{{/if}} nav-link d-block d-lg-none' href="/register">Account</a>
-                    <a class='{{#if state.cart}}active{{/if}} nav-link d-block d-lg-none' href='/cart'>Cart (<span data-cart-count>0</span>)</a>
+                    <a class='{{#if state.account}}active{{/if}} nav-link d-block d-lg-none' href="/register" aria-label="Account Button">Account</a>
+                    <a class='{{#if state.cart}}active{{/if}} nav-link d-block d-lg-none' href='/cart' aria-label="Cart Button">Cart (<span data-cart-count>0</span>)</a>
                </div>
           </div>
      </div>
